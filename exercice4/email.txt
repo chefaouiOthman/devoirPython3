@@ -1,0 +1,10 @@
+othman@gmail.com
+user123@yahoo.com
+test.user@outlook.com
+contact@my-domain.org
+hello.world@company.co.uk
+python.dev@protonmail.com
+invalid-email@@gmail.com
+bademail.com
+user@domain
+admin@linux-server.net
